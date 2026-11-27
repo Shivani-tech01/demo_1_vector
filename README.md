@@ -109,8 +109,3 @@ Streamlit Community Cloud.
 - RAG evaluation
 - Better source citations
 
-## 👩‍💻 Author
-
-Shivani
-
-GitHub: https://github.com/Shivani-tech01
