@@ -1,0 +1,23 @@
+
+# Virtual environment
+venv/
+.venv/
+
+# API keys
+.env
+.streamlit/secrets.toml
+
+# Python generated files
+__pycache__/
+*.pyc
+
+# Uploaded documents
+*.pdf
+uploads/
+
+# Chroma database
+.chroma/
+
+# Operating system files
+.DS_Store
+Thumbs.db
